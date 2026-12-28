@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript when referring to these results."
+title: "Similar Accuracy, Different Portfolios: Detecting Hidden Changes in AI Trading Agents"
+type: software
+authors:
+  - family-names: Kang
+    given-names: Haeyong
+    orcid: "https://orcid.org/0009-0001-9764-8676"
